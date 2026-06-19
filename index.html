@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Mundial FIFA 2026</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
 
@@ -14,290 +14,588 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:'Poppins',sans-serif;
+font-family:Arial, sans-serif;
 scroll-behavior:smooth;
 }
 
+
 body{
-background:#f5f7fa;
-color:#333;
+background:#f2f4f8;
+color:#222;
 }
 
+
+/* MENU */
+
 nav{
+
 position:fixed;
 top:0;
 width:100%;
-background:rgba(0,0,0,.85);
+background:#001b44;
 padding:15px;
-z-index:1000;
+z-index:10;
+
 }
 
 nav ul{
+
 display:flex;
 justify-content:center;
+gap:35px;
 list-style:none;
-gap:30px;
+
 }
+
 
 nav a{
+
 color:white;
 text-decoration:none;
-font-weight:600;
-transition:.3s;
+font-weight:bold;
+
 }
 
-nav a:hover{
-color:#FFD700;
-}
+
+/* PORTADA */
 
 .hero{
+
 height:100vh;
+
 background:
-linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
-url("https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1600&q=80");
+
+linear-gradient(
+rgba(0,20,60,.6),
+rgba(0,0,0,.6)
+),
+
+url("https://images.unsplash.com/photo-1517466787929-bc90951d0974");
+
 background-size:cover;
 background-position:center;
+
 display:flex;
 align-items:center;
 justify-content:center;
+
 text-align:center;
+
 color:white;
+
 }
+
 
 .hero h1{
-font-size:5rem;
+
+font-size:70px;
+
 }
+
 
 .hero p{
-font-size:1.3rem;
-margin-top:15px;
+
+font-size:25px;
+margin:20px;
+
 }
+
 
 .btn{
-display:inline-block;
-margin-top:25px;
-padding:14px 28px;
-background:#FFD700;
+
+background:#ffd700;
 color:black;
-text-decoration:none;
-font-weight:bold;
+
+padding:15px 35px;
+
 border-radius:30px;
+
+text-decoration:none;
+
+font-weight:bold;
+
 }
+
+
+/* SECCIONES */
+
 
 section{
+
 padding:90px 10%;
+
 }
+
 
 h2{
+
 text-align:center;
-margin-bottom:40px;
+
 color:#003366;
-font-size:2.5rem;
+
+font-size:40px;
+
+margin-bottom:40px;
+
 }
+
+
+/* CARRUSEL */
+
+
+.slider{
+
+width:100%;
+
+height:450px;
+
+overflow:hidden;
+
+border-radius:20px;
+
+}
+
+
+
+.slides{
+
+display:flex;
+
+width:400%;
+
+animation:slide 16s infinite;
+
+}
+
+
+
+.slides img{
+
+width:25%;
+
+height:450px;
+
+object-fit:cover;
+
+}
+
+
+
+@keyframes slide{
+
+
+0%{margin-left:0;}
+
+25%{margin-left:0;}
+
+30%{margin-left:-100%;}
+
+50%{margin-left:-100%;}
+
+55%{margin-left:-200%;}
+
+75%{margin-left:-200%;}
+
+80%{margin-left:-300%;}
+
+100%{margin-left:-300%;}
+
+}
+
+
+
+/* TARJETAS */
+
 
 .cards{
+
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:25px;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:30px;
+
 }
+
+
 
 .card{
+
 background:white;
-border-radius:15px;
+
+border-radius:20px;
+
 overflow:hidden;
-box-shadow:0 5px 15px rgba(0,0,0,.15);
-transition:.3s;
+
+box-shadow:0 8px 20px #ccc;
+
 }
 
-.card:hover{
-transform:translateY(-8px);
-}
+
 
 .card img{
+
 width:100%;
+
 height:220px;
+
 object-fit:cover;
+
 }
 
-.card-content{
+
+.card div{
+
 padding:20px;
+
 }
 
-.gallery{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:15px;
-}
 
-.gallery img{
-width:100%;
-height:250px;
-object-fit:cover;
-border-radius:15px;
-transition:.3s;
-}
 
-.gallery img:hover{
-transform:scale(1.05);
-}
+/* ESTADIOS */
 
-.facts{
+
+.stadium{
+
 background:#003366;
+
 color:white;
+
 }
 
-.facts ul{
-max-width:800px;
-margin:auto;
-font-size:1.1rem;
-line-height:2;
+
+.stadium h2{
+
+color:white;
+
 }
+
+
+
+/* DATOS */
+
+
+.info{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+}
+
+
+.box{
+
+background:white;
+
+padding:25px;
+
+border-radius:15px;
+
+text-align:center;
+
+}
+
+
+/* FOOTER */
+
 
 footer{
-background:#001a33;
+
+background:#001b44;
+
 color:white;
+
 text-align:center;
+
 padding:30px;
+
 }
 
+
 </style>
+
 </head>
+
+
 <body>
 
+
 <nav>
+
 <ul>
+
 <li><a href="#inicio">Inicio</a></li>
-<li><a href="#anfitriones">Anfitriones</a></li>
+
+<li><a href="#mundial">Mundial</a></li>
+
 <li><a href="#estadios">Estadios</a></li>
-<li><a href="#favoritos">Favoritos</a></li>
-<li><a href="#datos">Curiosidades</a></li>
+
+<li><a href="#paises">Países</a></li>
+
+<li><a href="#datos">Datos</a></li>
+
 </ul>
+
 </nav>
 
-<section class="hero" id="inicio">
+
+
+<div class="hero" id="inicio">
+
 <div>
+
 <h1>MUNDIAL FIFA 2026</h1>
-<p>La edición más grande en la historia del fútbol</p>
-<a href="#anfitriones" class="btn">Explorar</a>
+
+<p>La Copa Mundial más grande de la historia</p>
+
+<a class="btn" href="#mundial">
+Explorar
+</a>
+
 </div>
+
+</div>
+
+
+
+
+<section id="mundial">
+
+<h2>El Mundial 2026</h2>
+
+
+<p>
+
+La Copa Mundial FIFA 2026 será organizada por Estados Unidos,
+México y Canadá. Será la primera edición con 48 selecciones,
+104 partidos y una nueva etapa para el fútbol mundial.
+
+</p>
+
+
+
+<br><br>
+
+
+<div class="slider">
+
+<div class="slides">
+
+
+<img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55">
+
+<img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2">
+
+<img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e">
+
+<img src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c">
+
+
+</div>
+
+</div>
+
+
 </section>
 
-<section id="anfitriones">
+
+
+
+
+
+<section id="estadios" class="stadium">
+
+
+<h2>Estadios del Mundial 2026</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/12/MetLife_Stadium_2014.jpg">
+
+<div>
+
+<h3>MetLife Stadium</h3>
+
+<p>Nueva York - Nueva Jersey</p>
+
+</div>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Estadio_Azteca_2022.jpg">
+
+<div>
+
+<h3>Estadio Azteca</h3>
+
+<p>Ciudad de México</p>
+
+</div>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/SoFi_Stadium_2021.jpg">
+
+<div>
+
+<h3>SoFi Stadium</h3>
+
+<p>Los Ángeles</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section id="paises">
+
 
 <h2>Países Anfitriones</h2>
 
-<div class="cards">
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1483721310020-03333e577078?auto=format&fit=crop&w=1200&q=80">
-<div class="card-content">
-<h3>Estados Unidos</h3>
-<p>Será el país con más ciudades sede y la mayor cantidad de partidos.</p>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?auto=format&fit=crop&w=1200&q=80">
-<div class="card-content">
-<h3>México</h3>
-<p>Se convertirá en el primer país en organizar tres Copas del Mundo.</p>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1503614472-8c93d56cd5f5?auto=format&fit=crop&w=1200&q=80">
-<div class="card-content">
-<h3>Canadá</h3>
-<p>Participará como anfitrión por primera vez en un Mundial masculino.</p>
-</div>
-</div>
-
-</div>
-
-</section>
-
-<section id="estadios">
-
-<h2>Galería Mundialista</h2>
-
-<div class="gallery">
-
-<img src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?auto=format&fit=crop&w=1200&q=80">
-<img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1200&q=80">
-<img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&q=80">
-<img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=80">
-
-</div>
-
-</section>
-
-<section id="favoritos">
-
-<h2>Selecciones Favoritas</h2>
 
 <div class="cards">
 
-<div class="card">
-<div class="card-content">
-<h3>Argentina</h3>
-<p>Actual campeona mundial y una de las favoritas para llegar lejos.</p>
-</div>
-</div>
 
 <div class="card">
-<div class="card-content">
-<h3>Brasil</h3>
-<p>La selección más ganadora en la historia de la Copa Mundial.</p>
-</div>
-</div>
 
-<div class="card">
-<div class="card-content">
-<h3>Francia</h3>
-<p>Potencia europea con una generación repleta de talento.</p>
-</div>
-</div>
+<img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29">
 
-<div class="card">
-<div class="card-content">
-<h3>España</h3>
-<p>Equipo joven y dinámico con gran proyección internacional.</p>
-</div>
+<div>
+
+<h3>🇺🇸 Estados Unidos</h3>
+
+<p>Principal sede del torneo.</p>
+
 </div>
 
 </div>
+
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1518105779142-d975f22f1a6">
+
+<div>
+
+<h3>🇲🇽 México</h3>
+
+<p>Primer país con tres Mundiales.</p>
+
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1503614472-8c93d56cd5f5">
+
+<div>
+
+<h3>🇨🇦 Canadá</h3>
+
+<p>Debut como anfitrión masculino.</p>
+
+</div>
+
+</div>
+
+
+
+</div>
+
 
 </section>
 
-<section class="facts" id="datos">
 
-<h2>Curiosidades</h2>
 
-<ul>
-<li>⚽ Primer Mundial con 48 selecciones.</li>
-<li>⚽ Primer Mundial organizado por tres países.</li>
-<li>⚽ Tendrá 104 partidos.</li>
-<li>⚽ Se espera una audiencia récord mundial.</li>
-<li>⚽ Más de 16 ciudades serán sede del torneo.</li>
-</ul>
+
+
+<section id="datos">
+
+
+<h2>Datos importantes</h2>
+
+
+<div class="info">
+
+
+<div class="box">
+<h3>48</h3>
+<p>Selecciones</p>
+</div>
+
+
+<div class="box">
+<h3>104</h3>
+<p>Partidos</p>
+</div>
+
+
+<div class="box">
+<h3>3</h3>
+<p>Países sede</p>
+</div>
+
+
+<div class="box">
+<h3>2026</h3>
+<p>Año del torneo</p>
+</div>
+
+
+</div>
+
 
 </section>
+
+
 
 <footer>
 
-<h3>Mundial FIFA 2026</h3>
-
-<p>Proyecto educativo elaborado por Andrés Crespo</p>
+<h2 style="color:white">
+Mundial FIFA 2026
+</h2>
 
 <p>
-Visita la página oficial:
-<a href="https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026"
-style="color:#FFD700;">
-FIFA World Cup 2026
-</a>
+Proyecto realizado por Andrés Crespo
 </p>
+
 
 </footer>
 
+
+
 </body>
+
 </html>
